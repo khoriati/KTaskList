@@ -448,4 +448,84 @@ final class TaskStore: ObservableObject {
     func revealDataFolder() {
         NSWorkspace.shared.activateFileViewerSelecting([dataFileURL])
     }
+
+    // MARK: - Importação de outra pasta de dados
+
+    /// Resultado de `importTasks(fromFolder:)`.
+    struct ImportSummary: Equatable {
+        /// Árvores (itens raiz) acrescentadas.
+        var imported = 0
+        /// Árvores ignoradas por já existirem (mesmo `id` em qualquer nível).
+        var skipped = 0
+        /// Arquivos de anexo copiados.
+        var attachments = 0
+    }
+
+    enum ImportError: LocalizedError, Equatable {
+        case sameFolder
+        case missingDataFile
+        case unreadable
+
+        var errorDescription: String? {
+            switch self {
+            case .sameFolder: return "Essa já é a pasta de dados em uso."
+            case .missingDataFile: return "A pasta escolhida não contém um arquivo tasks.json."
+            case .unreadable: return "O tasks.json da pasta escolhida não pôde ser lido."
+            }
+        }
+    }
+
+    /// Acrescenta os itens de outra pasta de dados do KTaskList (um `tasks.json` e,
+    /// opcionalmente, `Attachments/`). Serve para trazer os dados da versão distribuída
+    /// fora da loja para a versão em sandbox, que não enxerga a pasta antiga sozinha.
+    ///
+    /// Nunca substitui nem apaga: árvores cujo `id` (em qualquer nível) já existe são
+    /// ignoradas, o que torna a operação repetível sem duplicar itens. A pasta de
+    /// origem não é alterada.
+    @discardableResult
+    func importTasks(fromFolder folder: URL) throws -> ImportSummary {
+        guard folder.standardizedFileURL.path != baseDirectory.standardizedFileURL.path else {
+            throw ImportError.sameFolder
+        }
+        guard let data = try? Data(contentsOf: folder.appendingPathComponent("tasks.json")) else {
+            throw ImportError.missingDataFile
+        }
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        guard let incoming = try? decoder.decode([TaskItem].self, from: data) else {
+            throw ImportError.unreadable
+        }
+
+        let sourceAttachments = folder.appendingPathComponent("Attachments", isDirectory: true)
+        let fm = FileManager.default
+        var knownIDs = Set(allTasks.map(\.id))
+        var accepted: [TaskItem] = []
+        var summary = ImportSummary()
+
+        for root in incoming {
+            let subtree = [root].flattened
+            let ids = subtree.map(\.id)
+            guard Set(ids).count == ids.count, knownIDs.isDisjoint(with: ids) else {
+                summary.skipped += 1
+                continue
+            }
+            for attachment in subtree.flatMap(\.attachments) {
+                let name = (attachment.fileName as NSString).lastPathComponent
+                let source = sourceAttachments.appendingPathComponent(name)
+                let destination = fileURL(for: attachment)
+                guard fm.fileExists(atPath: source.path), !fm.fileExists(atPath: destination.path) else { continue }
+                do {
+                    try fm.copyItem(at: source, to: destination)
+                    summary.attachments += 1
+                } catch {
+                    logger.error("Falha ao copiar anexo na importação: \(error.localizedDescription, privacy: .private)")
+                }
+            }
+            knownIDs.formUnion(ids)
+            accepted.append(root)
+            summary.imported += 1
+        }
+        if !accepted.isEmpty { tasks.append(contentsOf: accepted) }
+        return summary
+    }
 }
