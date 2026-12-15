@@ -132,6 +132,9 @@ fi
 
 # ---------------------------------------------------------------- assinatura do app
 
+# A loja recusa pacotes com arquivos legíveis só pelo dono (erro 90255); o perfil
+# costuma ser guardado com permissão restrita.
+chmod -R u+rwX,go+rX,go-w "$APP"
 xattr -cr "$APP"
 if [ "$SIGN_APP" = "-" ]; then
   step "Assinando (ad-hoc, com sandbox)"
