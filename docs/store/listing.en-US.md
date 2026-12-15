@@ -7,7 +7,7 @@ character limit is shown; when editing, make sure the text still fits.
 
 | Field | Limit | Value |
 |---|---|---|
-| Name | 30 | `KTaskList` |
+| Name | 30 | `KTaskList: Mind Map Tasks` (plain `KTaskList` is taken by another account in the en-US store) |
 | Subtitle | 30 | `Tasks as a mind map` |
 | Primary category | — | Productivity |
 | Secondary category | — | Utilities |
@@ -90,7 +90,8 @@ KTaskList is a menu bar app (LSUIElement): it does not appear in the Dock. After
 
 ## Screenshot plan
 
-Real captures of the app, at 2880 × 1800 px (or 1280 × 800, 1440 × 900,
+The captures in use are in [screenshots/](screenshots/) (2560 × 1600). Plan for
+extending the set — real captures of the app, at 2880 × 1800 px (or 1280 × 800, 1440 × 900,
 2560 × 1600), with no price and no "free" wording inside the image.
 
 | # | Screen | Suggested caption |

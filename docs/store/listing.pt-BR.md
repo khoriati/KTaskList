@@ -89,7 +89,8 @@ O KTaskList é um app de barra de menu (LSUIElement): não aparece no Dock. Apó
 
 ## Roteiro de capturas de tela
 
-Capturas reais do app, em 2880 × 1800 px (ou 1280 × 800, 1440 × 900,
+As capturas em uso estão em [screenshots/](screenshots/) (2560 × 1600). Roteiro
+para ampliar o conjunto — capturas reais do app, em 2880 × 1800 px (ou 1280 × 800, 1440 × 900,
 2560 × 1600), sem preço nem a palavra "grátis" na imagem.
 
 | # | Tela | Legenda sugerida |

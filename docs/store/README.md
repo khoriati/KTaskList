@@ -23,7 +23,9 @@ flowchart LR
 
 ## Estado atual × exigido pela loja
 
-Conferido em 2026-12-14 com `scripts/build-store.sh`.
+Conferido em 2026-12-14 com `scripts/build-store.sh` e na App Store Connect. Na
+loja en-US o nome é `KTaskList: Mind Map Tasks`, porque `KTaskList` já pertence a
+outra conta nesse idioma.
 
 | Item | Exigido pela Mac App Store | Situação |
 |---|---|---|
@@ -40,8 +42,13 @@ Conferido em 2026-12-14 com `scripts/build-store.sh`.
 | Assinatura do `.pkg` | Certificado *Mac Installer Distribution* | Pronto — criado em 2026-12-14, no chaveiro de login |
 | Perfil de provisionamento | Perfil *Mac App Store* do bundle id | Pronto — "KTaskList Mac App Store", em `~/.appstoreconnect/ktasklist/` |
 | App ID | Identificador `br.com.khori.ktasklist` registrado | Pronto — registrado em 2026-12-14 |
-| Registro do app | Registro na App Store Connect | **Pendente** — só pode ser criado pelo site (a API não permite) |
-| Capturas de tela | Ao menos uma, em 1280 × 800, 1440 × 900, 2560 × 1600 ou 2880 × 1800 | **Pendente** |
+| Registro do app | Registro na App Store Connect | Pronto — criado em 2026-12-14 (SKU `ktasklist-macos`, idioma principal pt-BR) |
+| Build | Pacote validado e enviado | Pronto — 1.1.0 (2), vinculado à versão |
+| Ficha | Textos, categorias, preço, territórios, classificação etária | Pronto — pt-BR e en-US, gratuito, todos os territórios, 4+ |
+| Privacidade do app | Rótulo publicado | Pronto — "Dados não coletados" |
+| Capturas de tela | Ao menos uma, em 1280 × 800, 1440 × 900, 2560 × 1600 ou 2880 × 1800 | Pronto — [screenshots/](screenshots/), duas capturas por idioma |
+| Contato para a revisão | Nome, telefone e e-mail | **Pendente** — preencher em *Informações de revisão do app* |
+| Envio para revisão | Botão *Adicionar para revisão* | **Pendente** — depois do contato e com a política de privacidade já em `main` |
 | Idioma da interface | — | Somente português; declarado na ficha en-US |
 
 ## Passo a passo do envio
@@ -51,13 +58,10 @@ do certificado de instalador e o perfil ficam fora do repositório, em
 `~/.appstoreconnect/ktasklist/` (inclua essa pasta no backup da máquina; em outro
 Mac, importe `mac_installer.key` e `mac_installer.cer` no chaveiro).
 
-1. **Registro do app** (uma única vez, pelo site). Na
-   [App Store Connect](https://appstoreconnect.apple.com), *Apps* → **+** →
-   *Novo app*: plataforma macOS, nome `KTaskList`, idioma principal Português
-   (Brasil), bundle id `br.com.khori.ktasklist`, SKU `ktasklist-macos`. Preencha a
-   ficha com os textos de [listing.pt-BR.md](listing.pt-BR.md) e
-   [listing.en-US.md](listing.en-US.md), preço gratuito e privacidade "Dados não
-   coletados".
+1. **Registro do app.** Já existe na
+   [App Store Connect](https://appstoreconnect.apple.com) (só pode ser criado pelo
+   site; a API pública não permite). A ficha segue
+   [listing.pt-BR.md](listing.pt-BR.md) e [listing.en-US.md](listing.en-US.md).
 2. **Build e pacote.**
 
    ```bash
@@ -77,8 +81,9 @@ Mac, importe `mac_installer.key` e `mac_installer.cer` no chaveiro).
 
    A cada novo envio da mesma versão, aumente o número do build:
    `KTASKLIST_BUILD=3 scripts/build-store.sh --upload`.
-4. **Capturas e revisão.** Anexe as capturas (roteiro nas fichas), selecione o
-   build enviado e submeta para revisão.
+4. **Revisão.** Na versão em preparação, selecione o build enviado, confira as
+   capturas e o contato em *Informações de revisão do app* e clique em *Adicionar
+   para revisão*.
 
 O certificado de instalador e o perfil vencem em 2027; renove-os em
 [Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources)

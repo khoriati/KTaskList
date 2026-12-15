@@ -62,6 +62,11 @@ folder.
 
 <img src="docs/assets/recursos-en.svg" alt="Features: mind map, Markdown notes, reminders, attachments, menu bar and local-first" width="100%">
 
+<p align="center">
+  <img src="docs/store/screenshots/01-mapa.png" alt="KTaskList mind map with a project, sub-items, reminders and an overdue item" width="88%"><br>
+  <sub>Actual app screen: the mind map in the detached window (interface in Portuguese).</sub>
+</p>
+
 ```mermaid
 mindmap
   root((KTaskList))
