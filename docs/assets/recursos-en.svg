@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" aria-label="Everything an item needs, at any level">
+<title>Everything an item needs, at any level</title>
+<defs>
+  <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/>
+  </linearGradient>
+  <linearGradient id="marca" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="460" rx="24" fill="url(#fundo)"/>
+<text x="640" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">Everything an item needs, at any level</text>
+<rect x="40" y="100" width="384" height="144" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<circle cx="86" cy="146" r="24" fill="#818cf8" fill-opacity="0.22" stroke="#818cf8"/>
+<g transform="translate(86 146)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-7 0 L6 -7 M-7 0 L6 7"/><circle cx="-8" cy="0" r="3.5" fill="#fff"/><circle cx="7" cy="-7" r="3" fill="#fff"/><circle cx="7" cy="7" r="3" fill="#fff"/></g>
+<text x="126" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Mind map</text>
+<text x="64" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Drag whole subtrees, reorder,</text>
+<text x="64" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">collapse branches and zoom.</text>
+<rect x="448" y="100" width="384" height="144" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<circle cx="494" cy="146" r="24" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee"/>
+<g transform="translate(494 146)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 6 V-6 L-6 0 L-1 -6 V6 M6 -6 V6 M2 2 L6 6 L10 2"/></g>
+<text x="534" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Markdown notes</text>
+<text x="472" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">WYSIWYG editor: type Markdown and</text>
+<text x="472" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">see it formatted as you go.</text>
+<rect x="856" y="100" width="384" height="144" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<circle cx="902" cy="146" r="24" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24"/>
+<g transform="translate(902 146)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 5 H8 L6 2 V-3 A6 6 0 0 0 -6 -3 V2 Z M-2 9 H2"/></g>
+<text x="942" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Reminders</text>
+<text x="880" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Exact time or day only, with snooze,</text>
+<text x="880" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">complete and overdue warnings.</text>
+<rect x="40" y="268" width="384" height="144" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<circle cx="86" cy="314" r="24" fill="#f472b6" fill-opacity="0.22" stroke="#f472b6"/>
+<g transform="translate(86 314)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-7 -10 H2 L7 -5 V10 H-7 Z M2 -10 V-5 H7"/></g>
+<text x="126" y="321" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Attachments</text>
+<text x="64" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Pick a file, drag from Finder or</text>
+<text x="64" y="388" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">paste images straight into an item.</text>
+<rect x="448" y="268" width="384" height="144" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<circle cx="494" cy="314" r="24" fill="#34d399" fill-opacity="0.22" stroke="#34d399"/>
+<g transform="translate(494 314)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 -8 H11 V8 H-11 Z M-11 -3 H11"/><circle cx="6" cy="-5.5" r="1.2" fill="#fff"/></g>
+<text x="534" y="321" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Menu bar</text>
+<text x="472" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Pending counter always in sight;</text>
+<text x="472" y="388" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">one click opens the panel.</text>
+<rect x="856" y="268" width="384" height="144" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<circle cx="902" cy="314" r="24" fill="#a78bfa" fill-opacity="0.22" stroke="#a78bfa"/>
+<g transform="translate(902 314)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-7 -1 H7 V9 H-7 Z M-4 -1 V-5 A4 4 0 0 1 4 -5 V-1"/></g>
+<text x="942" y="321" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Local-first</text>
+<text x="880" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">A readable JSON in your user</text>
+<text x="880" y="388" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1" text-anchor="start">folder, with automatic backup.</text>
+</svg>

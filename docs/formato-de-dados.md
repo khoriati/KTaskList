@@ -1,7 +1,10 @@
 # Formato de dados (`tasks.json`)
 
+**Português (Brasil)** · [English](en/data-format.md)
+
 Arquivo: `~/Library/Application Support/KTaskList/tasks.json`
-(ou `$KTASKLIST_DATA_DIR/tasks.json`). Codificado por `JSONEncoder` com
+(ou `$KTASKLIST_DATA_DIR/tasks.json`; na versão da Mac App Store, dentro do contêiner
+`~/Library/Containers/br.com.khori.ktasklist/Data/`). Codificado por `JSONEncoder` com
 `dateEncodingStrategy = .iso8601`, `prettyPrinted` e `sortedKeys`; lido por
 `JSONDecoder` com `.iso8601`. Gravação atômica; `tasks.backup.json` é a cópia do
 último arquivo carregado com sucesso.
