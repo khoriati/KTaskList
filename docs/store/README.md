@@ -45,11 +45,13 @@ outra conta nesse idioma.
 | App ID | Identificador `br.com.khori.ktasklist` registrado | Pronto — registrado em 2026-12-14 |
 | Registro do app | Registro na App Store Connect | Pronto — criado em 2026-12-14 (SKU `ktasklist-macos`, idioma principal pt-BR) |
 | Build | Pacote validado e enviado | Pronto — 1.1.0 (2), vinculado à versão |
-| Ficha | Textos, categorias, preço, territórios, classificação etária | Pronto — pt-BR e en-US, gratuito, todos os territórios, 4+ |
+| Ficha | Textos, categorias, preço, territórios, classificação etária | Pronto — pt-BR e en-US, gratuito, 174 territórios, 4+ |
 | Privacidade do app | Rótulo publicado | Pronto — "Dados não coletados" |
 | Capturas de tela | Ao menos uma, em 1280 × 800, 1440 × 900, 2560 × 1600 ou 2880 × 1800 | Pronto — [screenshots/](screenshots/), duas capturas por idioma |
 | Contato para a revisão | Nome, telefone e e-mail | Pronto |
-| Envio para revisão | Botão *Adicionar para revisão* | **Pendente** — com o site publicado |
+| Envio para revisão | Versão submetida | Enviado em 2026-12-14 — versão 1.1.0 (2) aguardando revisão |
+| China continental | *Avaliação de segurança* e *Conteúdo sintético ou gerado por IA* em Conformidade do app | **Fora da distribuição** — território retirado até os dois formulários serem preenchidos |
+| União Europeia | *Regulamento dos Serviços Digitais* (status de comerciante) em Conformidade do app | **Conferir** — declaração da conta, feita pelo titular |
 | Idioma da interface | — | Somente português; declarado na ficha en-US |
 
 ## Passo a passo do envio
