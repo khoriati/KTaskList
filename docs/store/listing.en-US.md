@@ -20,9 +20,9 @@ character limit is shown; when editing, make sure the text still fits.
 
 | Field | Value |
 |---|---|
-| Support URL | `https://github.com/khoriati/KTaskList/issues` |
-| Marketing URL | `https://github.com/khoriati/KTaskList` |
-| Privacy Policy URL | `https://github.com/khoriati/KTaskList/blob/main/docs/en/privacy.md` |
+| Support URL | `https://khoriati.github.io/KTaskList/en/support/` |
+| Marketing URL | `https://khoriati.github.io/KTaskList/en/` |
+| Privacy Policy URL | `https://khoriati.github.io/KTaskList/en/privacy/` |
 
 ## Promotional text (up to 170)
 

@@ -21,10 +21,13 @@ versões seguem [SemVer](https://semver.org/lang/pt-BR/).
 - Política de privacidade (`docs/privacidade.md`, `docs/en/privacy.md`).
 - Material para a Mac App Store em `docs/store/`: ficha em pt-BR e en-US e
   checklist do que falta no projeto para o envio.
+- Site no GitHub Pages (https://khoriati.github.io/KTaskList/) com início, política de privacidade e
+  suporte em pt-BR e en-US, gerado por `scripts/gerar-site.py`.
 - Gráficos da documentação em `docs/assets/`, gerados por
   `scripts/gerar-graficos-docs.py`.
 
 ### Alterado
+- CI no runner `macos-15` (o `macos-14` foi descontinuado).
 - Versão 1.1.0 (build 2) no `Info.plist`.
 - README reescrito: destaque para app gratuito e de código aberto, infográficos,
   diagramas Mermaid (recursos, lembretes, arquitetura, fluxo de gravação,

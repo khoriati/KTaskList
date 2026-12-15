@@ -37,7 +37,8 @@ outra conta nesse idioma.
 | `Info.plist` | Categoria e declaração de criptografia | Pronto — `LSApplicationCategoryType`, `ITSAppUsesNonExemptEncryption` |
 | Tela Sobre | Autoria, licença, privacidade e suporte acessíveis no app | Pronto — menu ⋯ → Sobre o KTaskList |
 | Migração de dados | Usuários da versão das Releases | Pronto — Configurações → Dados → Importar de outra pasta… |
-| Política de privacidade | URL pública | Pronto — [pt-BR](../privacidade.md) · [en-US](../en/privacy.md) |
+| Política de privacidade | URL pública | Pronto — [khoriati.github.io/KTaskList/privacidade](https://khoriati.github.io/KTaskList/privacidade/) · [en](https://khoriati.github.io/KTaskList/en/privacy/) |
+| Site e suporte | URLs de marketing e de suporte | Pronto — [GitHub Pages](https://khoriati.github.io/KTaskList/), gerado por `scripts/gerar-site.py` |
 | Textos da ficha | Nome, subtítulo, descrição, palavras-chave, URLs | Pronto — [pt-BR](listing.pt-BR.md) · [en-US](listing.en-US.md) |
 | Assinatura do `.pkg` | Certificado *Mac Installer Distribution* | Pronto — criado em 2026-12-14, no chaveiro de login |
 | Perfil de provisionamento | Perfil *Mac App Store* do bundle id | Pronto — "KTaskList Mac App Store", em `~/.appstoreconnect/ktasklist/` |
@@ -47,8 +48,8 @@ outra conta nesse idioma.
 | Ficha | Textos, categorias, preço, territórios, classificação etária | Pronto — pt-BR e en-US, gratuito, todos os territórios, 4+ |
 | Privacidade do app | Rótulo publicado | Pronto — "Dados não coletados" |
 | Capturas de tela | Ao menos uma, em 1280 × 800, 1440 × 900, 2560 × 1600 ou 2880 × 1800 | Pronto — [screenshots/](screenshots/), duas capturas por idioma |
-| Contato para a revisão | Nome, telefone e e-mail | **Pendente** — preencher em *Informações de revisão do app* |
-| Envio para revisão | Botão *Adicionar para revisão* | **Pendente** — depois do contato e com a política de privacidade já em `main` |
+| Contato para a revisão | Nome, telefone e e-mail | Pronto |
+| Envio para revisão | Botão *Adicionar para revisão* | **Pendente** — com o site publicado |
 | Idioma da interface | — | Somente português; declarado na ficha en-US |
 
 ## Passo a passo do envio
