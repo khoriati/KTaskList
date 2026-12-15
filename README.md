@@ -62,6 +62,11 @@ sua pasta de usuário.
 
 <img src="docs/assets/recursos-pt.svg" alt="Recursos: mapa mental, notas em Markdown, lembretes, anexos, barra de menu e local-first" width="100%">
 
+<p align="center">
+  <img src="docs/store/screenshots/01-mapa.png" alt="Mapa mental do KTaskList com um projeto, sub-itens, lembretes e item atrasado" width="88%"><br>
+  <sub>Tela real do app: mapa mental na janela destacada.</sub>
+</p>
+
 ```mermaid
 mindmap
   root((KTaskList))
