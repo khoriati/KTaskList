@@ -1,5 +1,7 @@
 # Contribuindo com o KTaskList
 
+**Português (Brasil)** · [English](CONTRIBUTING.en.md)
+
 Obrigado pelo interesse. Este guia explica como propor mudanças de forma que
 sejam fáceis de revisar e integrar.
 
@@ -29,8 +31,10 @@ KTASKLIST_DATA_DIR=/tmp/ktl KTASKLIST_OPEN_WINDOW=1 swift run KTaskList
 
 ## Padrões
 
-- **Idioma**: código e identificadores em inglês; comentários, docs, strings de
-  interface e commits em português (Brasil).
+- **Idioma**: código e identificadores em inglês; comentários, strings de
+  interface e commits em português (Brasil). A documentação voltada ao usuário é
+  **bilíngue**: ao alterar `README.md`, `docs/*.md` ou `CONTRIBUTING.md`, atualize
+  também o par em inglês (`README.en.md`, `docs/en/*.md`, `CONTRIBUTING.en.md`).
 - **Estilo**: 4 espaços, `// MARK:` para seções, doc comments `///` nas APIs
   públicas de cada tipo. Sem dependências externas.
 - **Arquitetura**: lógica pura (árvore, layout, Markdown) fora das views e coberta

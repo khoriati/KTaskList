@@ -1,27 +1,48 @@
 # Arquitetura do KTaskList
 
+**Português (Brasil)** · [English](en/architecture.md)
+
 Este documento descreve como o app é organizado, por onde os dados fluem e quais
 decisões de projeto sustentam o código. Leia-o antes de alterar qualquer módulo.
 
 ## Visão geral
 
-```
-┌──────────────────────────── Cenas (KTaskListApp) ────────────────────────────┐
-│ MenuBarExtra(.window)        Window "Tarefas" (destacada)        Settings     │
-│        └── RootView ──────────────┘                                            │
-│              └── NavigationStack[Route] → HomeView → TaskDetailView            │
-└──────────────────────────────────────┬───────────────────────────────────────┘
-                                       │ @EnvironmentObject
-          ┌────────────────────────────┼─────────────────────────────┐
-          ▼                            ▼                             ▼
-   TaskStore (@MainActor)        AppSettings (@MainActor)     ReminderScheduler
-   fonte da verdade              preferências (UserDefaults)  timer + eventos de sessão
-   [TaskItem] + anexos                                        ReminderAlertWindow
-          │ JSON atômico                                      DetachedWindows / TaskWindows
-          ▼
-   ~/Library/Application Support/KTaskList/{tasks.json, tasks.backup.json, Attachments/}
+```mermaid
+flowchart TB
+    subgraph CENAS["Cenas · KTaskListApp"]
+        direction LR
+        menu["MenuBarExtra(.window)"]
+        win["Window 'Tarefas'<br/>(destacada)"]
+        cfg["Settings"]
+        root["RootView<br/>NavigationStack[Route] → HomeView → TaskDetailView"]
+        menu --> root
+        win --> root
+    end
 
-   Lógica pura (sem UI, testada):  Models.swift · MindMapLayout.swift · MarkdownConverter.swift
+    subgraph ESTADO["Estado · @EnvironmentObject, @MainActor"]
+        direction LR
+        store["TaskStore<br/>fonte da verdade<br/>[TaskItem] + anexos"]
+        settings["AppSettings<br/>preferências"]
+        sched["ReminderScheduler<br/>timer + eventos de sessão"]
+    end
+
+    subgraph PURO["Lógica pura · sem UI, testada"]
+        direction LR
+        models["Models.swift"]
+        layout["MindMapLayout.swift"]
+        md["MarkdownConverter.swift"]
+    end
+
+    root --> store
+    root --> settings
+    cfg --> settings
+    sched --> store
+    sched --> janelas["ReminderAlertWindow<br/>DetachedWindows · TaskWindows"]
+    store --> models
+    root --> layout
+    root --> md
+    store -- "JSON atômico" --> disco[("~/Library/Application Support/KTaskList/<br/>tasks.json · tasks.backup.json · Attachments/")]
+    settings --> ud[("UserDefaults")]
 ```
 
 Três camadas, sem framework além de SwiftUI/AppKit:
@@ -52,7 +73,48 @@ o que torna o diff de estado do SwiftUI barato e o JSON trivial.
 
 Detalhes do JSON em [formato-de-dados.md](formato-de-dados.md).
 
+```mermaid
+classDiagram
+    class TaskItem {
+        UUID id
+        String title
+        String notes
+        Bool isDone
+        Date createdAt
+    }
+    class Reminder {
+        Date date
+        Bool hasTime
+        Date acknowledgedAt
+        fireDate()
+        deadline()
+    }
+    class Attachment {
+        UUID id
+        String fileName
+        String displayName
+        Date createdAt
+    }
+    TaskItem "1" *-- "0..*" TaskItem : subtasks
+    TaskItem "1" *-- "0..1" Reminder : reminder
+    TaskItem "1" *-- "0..*" Attachment : attachments
+```
+
 ## TaskStore: fonte da verdade
+
+```mermaid
+sequenceDiagram
+    participant V as Views
+    participant S as TaskStore
+    participant D as Disco
+
+    Note over S,D: init → load() lê tasks.json e grava tasks.backup.json
+    V->>S: update, move, commitTitle…
+    S-->>V: tasks publicado (novo estado)
+    S->>S: scheduleSave() · debounce de 300 ms
+    S->>D: save() · escrita atômica
+    Note over S,D: willTerminate → flushPendingSave()
+```
 
 - `@Published var tasks: [TaskItem]` é o estado. Qualquer `didSet` (fora do
   carregamento inicial) agenda uma gravação com **debounce de 300 ms**
@@ -86,6 +148,11 @@ Detalhes do JSON em [formato-de-dados.md](formato-de-dados.md).
   (usado pelos testes). Se a pasta nova não existe e a antiga `TaskList/` contém
   um `tasks.json`, ela é renomeada para `KTaskList/` (a checagem do `tasks.json`
   evita mover a pasta de outro app com o mesmo nome).
+- Importação: `importTasks(fromFolder:)` acrescenta as árvores de outra pasta de
+  dados (um `tasks.json` e `Attachments/`), ignorando as que tenham algum `id` já
+  existente e copiando os anexos; nunca substitui nem apaga. É o caminho de
+  migração para o build em sandbox, que só lê a pasta antiga depois que o usuário
+  a escolhe no painel (Configurações → Dados).
 - `fileURL(for:)` usa só o último componente de `fileName`: um JSON editado por
   fora não consegue apontar (nem apagar) nada fora de `Attachments/`.
 
@@ -162,6 +229,25 @@ leitura" dentro do app. Ampliar o subconjunto é uma contribuição bem-vinda
 
 ## Lembretes
 
+```mermaid
+stateDiagram-v2
+    state "Agendado" as Agendado
+    state "Vencido (isDue)" as Vencido
+    state "Alerta aberto" as Alerta
+    state "Dispensado (acknowledgedAt)" as Dispensado
+    state "Item concluído" as Concluido
+
+    [*] --> Agendado
+    Agendado --> Vencido: fireDate atingido
+    Vencido --> Alerta: timer de 20 s ou oportunidade de sessão
+    Alerta --> Agendado: snooze (sempre com horário)
+    Alerta --> Dispensado: acknowledge
+    Dispensado --> Alerta: próxima oportunidade
+    Alerta --> Concluido: concluir
+    Dispensado --> Concluido: concluir
+    Concluido --> [*]
+```
+
 `ReminderScheduler` observa o store e decide quando apresentar alertas:
 
 - Um `Timer` a cada 20 s verifica lembretes **com horário** (`fireDate <= now`).
@@ -186,6 +272,8 @@ leitura" dentro do app. Ampliar o subconjunto é uma contribuição bem-vinda
   ativa o app.
 - `Window("Tarefas")` é a janela destacada, aberta por `HomeView.detach()` via
   `openWindow`; abrir uma fecha o popover (`DetachedWindows`).
+- `Window("Sobre o KTaskList")` é a tela Sobre (`AboutView`), aberta pelo menu ⋯ e
+  por Configurações; os textos e links vêm de `AppInfo`.
 - `TaskWindows` abre a tela de um item a partir do alerta, que não vive em uma
   cena SwiftUI e por isso não tem `openWindow`.
 
@@ -244,6 +332,8 @@ filtros, atraso, persistência e backup, zonas de soltura), layout do mapa
 (`MindMapLayoutTests`) e Markdown (`MarkdownConverterTests`,
 `MarkdownInputRuleTests`) e persistência (`PersistenceTests`: chaves ausentes,
 arquivo ilegível preservado, carregamento sem regravação, flush, sanitização de
-anexos, rascunhos × itens reais). Os testes criam um `TaskStore` com
+anexos, rascunhos × itens reais) e importação (`ImportTests`: acréscimo com cópia
+de anexos, repetição sem duplicar, origens inválidas, descrição da versão). Os
+testes criam um `TaskStore` com
 `baseDirectory` temporária e `AppSettings` com `UserDefaults(suiteName:)`
 isolado, removido no `tearDown`, sem tocar nos dados reais.

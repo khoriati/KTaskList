@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="KTaskList — Suas tarefas em um mapa mental, direto na barra de menu do Mac.">
+<title>KTaskList — Suas tarefas em um mapa mental, direto na barra de menu do Mac.</title>
+<defs>
+  <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/>
+  </linearGradient>
+  <linearGradient id="marca" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="420" rx="24" fill="url(#fundo)"/>
+<rect x="72" y="64" width="64" height="64" rx="16" fill="url(#marca)"/>
+<path d="M89 97 L100 108 L120 85" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff" text-anchor="start">KTaskList</text>
+<text x="72" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="500" fill="#e2e8f0" text-anchor="start">Suas tarefas em um mapa mental,</text>
+<text x="72" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="500" fill="#e2e8f0" text-anchor="start">direto na barra de menu do Mac.</text>
+<text x="72" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Nativo para macOS 14+  ·  Markdown  ·  Lembretes  ·  Anexos</text>
+<rect x="72" y="300" width="117" height="38" rx="19" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.7"/>
+<circle cx="92" cy="319" r="4" fill="#34d399"/>
+<text x="104" y="324.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" text-anchor="start">Gratuito</text>
+<rect x="201" y="300" width="218" height="38" rx="19" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.7"/>
+<circle cx="221" cy="319" r="4" fill="#818cf8"/>
+<text x="233" y="324.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" text-anchor="start">Código aberto (MIT)</text>
+<rect x="431" y="300" width="136" height="38" rx="19" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.7"/>
+<circle cx="451" cy="319" r="4" fill="#22d3ee"/>
+<text x="463" y="324.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" text-anchor="start">100% local</text>
+<text x="72" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#7dd3fc" text-anchor="start">github.com/khoriati/KTaskList</text>
+<path d="M830 130 C850.0 130, 850.0 80, 870 80" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-opacity="0.85"/>
+<path d="M1020 80 C1040.0 80, 1040.0 80, 1060 80" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-opacity="0.85"/>
+<path d="M830 130 C850.0 130, 850.0 180, 870 180" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-opacity="0.85"/>
+<path d="M830 300 C850.0 300, 850.0 260, 870 260" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.85"/>
+<path d="M830 300 C850.0 300, 850.0 340, 870 340" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.85"/>
+<g opacity="1">
+<rect x="680" y="110.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="1.5"/>
+<circle cx="699" cy="130" r="7.5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="715" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Projeto X</text>
+</g>
+<g opacity="0.55">
+<rect x="870" y="60.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="1.5"/>
+<circle cx="889" cy="80" r="8" fill="#818cf8"/>
+<path d="M885 80 L888 83 L893.5 76.5" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="905" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Requisitos</text>
+</g>
+<g opacity="1">
+<rect x="1060" y="60.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="1.5"/>
+<circle cx="1079" cy="80" r="7.5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="1095" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Entrevistas</text>
+</g>
+<g opacity="1">
+<rect x="870" y="160.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+<circle cx="889" cy="180" r="7.5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="905" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Protótipo</text>
+</g>
+<text x="945.0" y="218.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f87171" text-anchor="middle">há 2 d</text>
+<g opacity="1">
+<rect x="680" y="280.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+<circle cx="699" cy="300" r="7.5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="715" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Casa</text>
+</g>
+<g opacity="1">
+<rect x="870" y="240.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+<circle cx="889" cy="260" r="7.5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="905" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Pagar contas</text>
+</g>
+<g opacity="0.55">
+<rect x="870" y="320.0" width="150" height="40" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+<circle cx="889" cy="340" r="8" fill="#34d399"/>
+<path d="M885 340 L888 343 L893.5 336.5" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="905" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#f1f5f9" text-anchor="start">Mercado</text>
+</g>
+</svg>

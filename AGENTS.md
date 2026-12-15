@@ -10,7 +10,8 @@ antes de alterar código.
 KTaskList: app nativo macOS 14+ de barra de menu (SwiftUI + AppKit), Swift Package
 puro, sem dependências externas, sem `.xcodeproj`. Tarefas em árvore recursiva,
 persistidas em JSON local. Idioma do código, comentários, commits e docs:
-**português (Brasil)**; nomes de tipos e funções em inglês, como já está.
+**português (Brasil)**; nomes de tipos e funções em inglês, como já está. A
+documentação voltada ao usuário tem também versão em **inglês (EUA)**.
 
 ## Pré-requisitos e preparação (faça nesta ordem)
 
@@ -35,11 +36,14 @@ persistidas em JSON local. Idioma do código, comentários, commits e docs:
 | Objetivo | Comando | Observação |
 |---|---|---|
 | Compilar (debug) | `swift build` | ~15 s na primeira vez |
-| Testes | `swift test` | 35 testes XCTest; devem passar sempre |
+| Testes | `swift test` | 39 testes XCTest; devem passar sempre |
 | Um teste só | `swift test --filter TaskTreeTests/testMoveValidation` | `Classe/método` |
 | Rodar sem instalar | `KTASKLIST_DATA_DIR=/tmp/ktl KTASKLIST_OPEN_WINDOW=1 swift run KTaskList` | isola os dados e abre a janela |
 | Bundle release | `scripts/build-app.sh` | gera `dist/KTaskList.app` com assinatura ad-hoc |
 | Instalar | `scripts/build-app.sh --install` | fecha a instância, copia para `/Applications` |
+| Testar em sandbox | `scripts/build-store.sh --local` | bundle com App Sandbox e assinatura ad-hoc em `dist/store/` |
+| Build da loja | `scripts/build-store.sh` | universal, Apple Distribution, `.pkg`; ver `docs/store/README.md` |
+| Regerar o ícone | `scripts/gerar-icone.sh` | de `Resources/AppIcon.svg` para `AppIcon.icns` |
 | Encerrar o app | `osascript -e 'tell application "KTaskList" to quit'` ou `pkill -x KTaskList` | |
 | Limpar build | `rm -rf .build dist` | |
 
@@ -65,6 +69,10 @@ Não existe lint configurado. Mantenha o estilo do código vizinho (4 espaços,
 - O app é `LSUIElement` (sem Dock). Campos de texto no popover da barra de menu
   precisam que o app esteja ativo (`NSApp.activate`), já tratado em
   `KTaskListApp` e `InlineTitleEditor`; preserve isso.
+- O build da loja roda em **App Sandbox** (`Resources/KTaskList.entitlements`): não
+  leia nem grave fora da pasta de dados sem que o usuário escolha o arquivo ou a
+  pasta (painel, arrastar, colar), e não acrescente entitlements sem discutir na PR.
+  Valide mudanças de arquivo/rede com `scripts/build-store.sh --local`.
 - Strings de UI em português, datas no formato ISO `YYYY-MM-DD`.
 - Não introduza dependências externas sem necessidade clara e sem discutir na PR.
 
@@ -79,6 +87,12 @@ Não existe lint configurado. Mantenha o estilo do código vizinho (4 espaços,
    lógico. Sem trailers de co-autoria ou assinatura de ferramenta.
 5. Atualize `CHANGELOG.md` (seção "Não lançado") e a documentação afetada
    (README, docs/) no mesmo PR.
+6. A documentação voltada ao usuário é **bilíngue**: toda alteração em `README.md`,
+   `docs/*.md` ou `CONTRIBUTING.md` precisa do par em inglês (`README.en.md`,
+   `docs/en/*.md`, `CONTRIBUTING.en.md`) no mesmo PR; idem para a ficha da loja em
+   `docs/store/`. Os SVGs de `docs/assets/` são gerados por
+   `scripts/gerar-graficos-docs.py` — edite o script, não o SVG. Se a contagem de
+   testes mudar, atualize README (pt/en), este arquivo e o script.
 
 ## Onde está cada coisa
 
@@ -94,3 +108,5 @@ Não existe lint configurado. Mantenha o estilo do código vizinho (4 espaços,
 | Cabeçalho, filtros, rodapé, menu ⋯ | `Views/HomeView.swift` |
 | Detalhe do item | `Views/TaskDetailView.swift`, `Views/AttachmentsSection.swift` |
 | Cenas e rotas | `KTaskListApp.swift` |
+| Tela Sobre, versão e links | `Views/AboutView.swift`, `AppInfo.swift` |
+| Assinatura, sandbox e pacote da loja | `scripts/build-store.sh`, `Resources/KTaskList.entitlements` |

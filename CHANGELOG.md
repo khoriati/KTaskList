@@ -5,6 +5,33 @@ versões seguem [SemVer](https://semver.org/lang/pt-BR/).
 
 ## Não lançado
 
+### Adicionado
+- Tela **Sobre o KTaskList** (menu ⋯ e Configurações): versão, licença, app
+  gratuito e de código aberto, links para o código-fonte, política de privacidade
+  e créditos do autor.
+- **Importar de outra pasta…** em Configurações → Dados: acrescenta os itens e
+  anexos de outra pasta de dados sem substituir nada (migração para a versão em
+  sandbox).
+- Preparação para a Mac App Store: App Sandbox (`Resources/KTaskList.entitlements`),
+  ícone do app (`Resources/AppIcon.svg`/`.icns`, `scripts/gerar-icone.sh`),
+  categoria e declaração de criptografia no `Info.plist` e `scripts/build-store.sh`
+  (binário universal, assinatura Apple Distribution, `.pkg`, validação e envio).
+- Documentação bilíngue (pt-BR e en-US): `README.en.md`, `CONTRIBUTING.en.md` e
+  `docs/en/` (arquitetura, formato de dados, privacidade).
+- Política de privacidade (`docs/privacidade.md`, `docs/en/privacy.md`).
+- Material para a Mac App Store em `docs/store/`: ficha em pt-BR e en-US e
+  checklist do que falta no projeto para o envio.
+- Gráficos da documentação em `docs/assets/`, gerados por
+  `scripts/gerar-graficos-docs.py`.
+
+### Alterado
+- Versão 1.1.0 (build 2) no `Info.plist`.
+- README reescrito: destaque para app gratuito e de código aberto, infográficos,
+  diagramas Mermaid (recursos, lembretes, arquitetura, fluxo de gravação,
+  composição do código e dos testes) e seção de créditos e aviso legal.
+- `docs/arquitetura.md`: diagrama ASCII substituído por Mermaid; novos diagramas
+  do modelo de dados, do fluxo de gravação e do ciclo dos lembretes.
+
 ## 1.0.0 — 2026-10-22
 
 Primeira versão pública, publicada como **KTaskList** (antes chamada TaskList).

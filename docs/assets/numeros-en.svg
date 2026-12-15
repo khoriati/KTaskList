@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 452" width="1280" height="452" role="img" aria-label="KTaskList by the numbers">
+<title>KTaskList by the numbers</title>
+<defs>
+  <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/>
+  </linearGradient>
+  <linearGradient id="marca" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="452" rx="24" fill="url(#fundo)"/>
+<text x="640" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">KTaskList by the numbers</text>
+<rect x="40" y="100" width="384" height="140" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="40" y="124" width="4" height="92" rx="2" fill="#34d399"/>
+<text x="68" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#34d399" text-anchor="start">$0</text>
+<text x="68" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="start">Free</text>
+<text x="68" y="221" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">no in-app purchases, no subscription</text>
+<rect x="448" y="100" width="384" height="140" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="448" y="124" width="4" height="92" rx="2" fill="#a78bfa"/>
+<text x="476" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#a78bfa" text-anchor="start">0</text>
+<text x="476" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="start">accounts or sign-ups</text>
+<text x="476" y="221" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">open it and start working</text>
+<rect x="856" y="100" width="384" height="140" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="856" y="124" width="4" height="92" rx="2" fill="#818cf8"/>
+<text x="884" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#818cf8" text-anchor="start">0</text>
+<text x="884" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="start">network requests</text>
+<text x="884" y="221" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">no cloud, no telemetry</text>
+<rect x="40" y="264" width="384" height="140" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="40" y="288" width="4" height="92" rx="2" fill="#22d3ee"/>
+<text x="68" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#22d3ee" text-anchor="start">0</text>
+<text x="68" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="start">system permissions</text>
+<text x="68" y="385" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">no notifications, no contacts</text>
+<rect x="448" y="264" width="384" height="140" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="448" y="288" width="4" height="92" rx="2" fill="#fbbf24"/>
+<text x="476" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#fbbf24" text-anchor="start">0</text>
+<text x="476" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="start">external dependencies</text>
+<text x="476" y="385" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">pure Swift, SwiftUI and AppKit</text>
+<rect x="856" y="264" width="384" height="140" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="856" y="288" width="4" height="92" rx="2" fill="#f472b6"/>
+<text x="884" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#f472b6" text-anchor="start">39</text>
+<text x="884" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="start">automated tests</text>
+<text x="884" y="385" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">tree, layout, Markdown, persistence</text>
+</svg>
