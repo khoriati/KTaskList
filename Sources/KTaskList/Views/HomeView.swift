@@ -98,6 +98,7 @@ struct HomeView: View {
                 Button("Limpar concluídas…", action: askClearCompleted)
                     .disabled(store.doneCount == 0)
                 Divider()
+                Button("Sobre o KTaskList") { openWindow(id: AboutView.sceneID) }
                 Button("Sair") { NSApplication.shared.terminate(nil) }
             } label: {
                 Image(systemName: "ellipsis.circle")

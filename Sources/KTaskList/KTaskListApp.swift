@@ -54,6 +54,11 @@ struct KTaskListApp: App {
         .defaultSize(width: 980, height: 700)
         .windowResizability(.contentMinSize)
 
+        Window("Sobre o KTaskList", id: AboutView.sceneID) {
+            AboutView()
+        }
+        .windowResizability(.contentSize)
+
         Settings {
             SettingsView()
                 .environmentObject(store)
