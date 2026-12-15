@@ -16,8 +16,9 @@
 
 **[Download](https://github.com/khoriati/KTaskList/releases/latest)** ·
 **[Source code](https://github.com/khoriati/KTaskList)** ·
-**[Privacy](docs/en/privacy.md)** ·
-**[Support](https://github.com/khoriati/KTaskList/issues)**
+**[Website](https://khoriati.github.io/KTaskList/en/)** ·
+**[Privacy](https://khoriati.github.io/KTaskList/en/privacy/)** ·
+**[Support](https://khoriati.github.io/KTaskList/en/support/)**
 
 </div>
 
@@ -502,7 +503,7 @@ Sources/KTaskList/
 Tests/KTaskListTests/         XCTest
 Resources/                    Info.plist, KTaskList.entitlements (sandbox), AppIcon.svg/.icns
 scripts/                      check-env.sh, build-app.sh, build-store.sh, gerar-icone.sh,
-                              gerar-graficos-docs.py
+                              gerar-graficos-docs.py, gerar-site.py (GitHub Pages)
 docs/                         architecture, data format, privacy, store listing (store/), en/
 ```
 
@@ -596,7 +597,7 @@ behavior you changed.
 |---|---|
 | Author | Marcos Khoriati — [linkedin.com/in/khoriati](https://www.linkedin.com/in/khoriati) |
 | Source code | <https://github.com/khoriati/KTaskList> |
-| Support | [GitHub Issues](https://github.com/khoriati/KTaskList/issues) |
+| Support | [khoriati.github.io/KTaskList/en/support](https://khoriati.github.io/KTaskList/en/support/) · [GitHub Issues](https://github.com/khoriati/KTaskList/issues) |
 | Website | <https://khori.com.br> |
 | Technology | Swift, SwiftUI and AppKit — no third-party libraries |
 

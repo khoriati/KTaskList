@@ -91,7 +91,11 @@ Não existe lint configurado. Mantenha o estilo do código vizinho (4 espaços,
    `docs/*.md` ou `CONTRIBUTING.md` precisa do par em inglês (`README.en.md`,
    `docs/en/*.md`, `CONTRIBUTING.en.md`) no mesmo PR; idem para a ficha da loja em
    `docs/store/`. Os SVGs de `docs/assets/` são gerados por
-   `scripts/gerar-graficos-docs.py` — edite o script, não o SVG. Se a contagem de
+   `scripts/gerar-graficos-docs.py` — edite o script, não o SVG. O site do GitHub
+   Pages (início, privacidade e suporte, pt-BR e en-US) é gerado por
+   `scripts/gerar-site.py` e publicado pelo workflow `pages.yml`; a política de
+   privacidade do site deve dizer o mesmo que `docs/privacidade.md` e
+   `docs/en/privacy.md`. Se a contagem de
    testes mudar, atualize README (pt/en), este arquivo e o script.
 
 ## Onde está cada coisa

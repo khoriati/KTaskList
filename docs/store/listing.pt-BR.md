@@ -21,9 +21,9 @@ continua dentro dele.
 
 | Campo | Valor |
 |---|---|
-| URL de suporte | `https://github.com/khoriati/KTaskList/issues` |
-| URL de marketing | `https://github.com/khoriati/KTaskList` |
-| URL da política de privacidade | `https://github.com/khoriati/KTaskList/blob/main/docs/privacidade.md` |
+| URL de suporte | `https://khoriati.github.io/KTaskList/suporte/` |
+| URL de marketing | `https://khoriati.github.io/KTaskList/` |
+| URL da política de privacidade | `https://khoriati.github.io/KTaskList/privacidade/` |
 
 ## Texto promocional (até 170)
 
